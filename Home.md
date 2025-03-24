@@ -1,4 +1,4 @@
 Welcome to the web wiki!
 
-[Dashboard](Dashboard)
+[Dashboard](Dashboard)<br>
 [API](API)
