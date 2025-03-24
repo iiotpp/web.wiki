@@ -1,1 +1,1 @@
-[Alerts](Alerts API)
+[Alerts](AlertsAPI)
